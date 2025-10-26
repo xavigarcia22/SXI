@@ -1,0 +1,8 @@
+site_name: SXI
+theme:
+  name: material
+nav:
+  - Inici: index.md
+  - Practica 1: ISC_DHCP_SERVER/ISC_DHCP_SERVER.md
+  - Practica 2: DHCP_MIKROTIK/DHCP_MIKROTIK.md
+  - Practica 3: KEA_DHCP_SERVER/KEA_DHCP_SERVER.md
